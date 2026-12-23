@@ -486,7 +486,7 @@ ${cta('Woran dürfen wir für Sie arbeiten?')}`,
       <p class="lead">Mein Name ist Philipp Furtmann. Seit dem Jahr 2000 führe ich das Familienunternehmen als Urenkel des Firmengründers in vierter Generation.</p>
       <p><strong>Philipp Furtmann</strong><br>Schreiner und Möbelkaufmann · Raum-, Möbel- und Lichtplanung</p>
     </div>
-    ${photo('ueber-uns-raum', 'Wohnraum unter der Dachschräge', '4/5')}
+    ${photo('philipp-furtmann', 'Porträt Philipp Furtmann', '4/5')}
   </div>
 </section>
 <section class="sand">
