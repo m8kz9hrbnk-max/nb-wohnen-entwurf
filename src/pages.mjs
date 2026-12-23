@@ -269,6 +269,22 @@ ${hero('Möbel & Raumplanung', 'Möbel nach Maß aus der eigenen Schreinerei', '
     ${photo('moebel-detail', 'Detail: Holzoberfläche, Kante oder Griff', '4/3')}
   </div>
 </section>
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Aus unserer Schreinerei</p>
+      <h2>Einige Möbel und Räume, die wir gebaut haben</h2>
+    </div>
+    <div class="grid g3">
+      ${photo('galerie-kueche-balken', 'Küche', '4/3')}
+      ${photo('galerie-buecherwand', 'Bücherwand', '4/3')}
+      ${photo('galerie-arbeitsplatz', 'Arbeitsplatz', '4/3')}
+      ${photo('galerie-sekretaer', 'Sekretär', '4/3')}
+      ${photo('galerie-kueche-hell', 'Küche', '4/3')}
+      ${photo('galerie-regaltisch', 'Schreibtisch mit Regal', '4/3')}
+    </div>
+  </div>
+</section>
 <section class="sand">
   <div class="wrap grid g2">
     <div>
