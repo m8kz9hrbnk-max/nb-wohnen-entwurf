@@ -102,7 +102,7 @@ export const pages = [
     </div>
     <div class="grid g2">
       ${photo('projekt-raum', 'Vollständige Raumplanung: Gesamtansicht eines fertigen Raumes', '4/3', '<strong>Ein ganzer Raum.</strong> Möbel, Stoffe, Farben und Licht aufeinander abgestimmt, geplant und umgesetzt aus einer Hand.')}
-      ${photo('projekt-massivholztor', 'Das aufgearbeitete kleine Massivholztor', '4/3', '<strong>Ein kleines Werkstattprojekt.</strong> Das Holz haben wir geschliffen und neu lackiert, die vorhandenen Scharniere aufgearbeitet und das Schloss wieder gängig gemacht.')}
+      ${photo('projekt-moebel', 'Einzelnes Möbel an einer Wand', '4/3', '<strong>Ein einzelnes Möbel.</strong> Auch ein Sideboard oder ein Hängeschrank für eine bestimmte Wand ist bei uns ein eigenes Projekt.')}
     </div>
   </div>
 </section>
@@ -391,7 +391,7 @@ ${hero('Schreinerei & Reparaturen', 'Reparaturen und Sonderanfertigungen', 'Eine
 </section>
 <section class="dark">
   <div class="wrap split">
-    ${photo('projekt-massivholztor', 'Das aufgearbeitete kleine Massivholztor', '4/3')}
+    ${photo('beispiel-treppe', 'Holzstufen einer Treppe', '4/3', 'Im Bild: Holzstufen an einer bestehenden Treppe. Ein Foto des Tors folgt.')}
     <div>
       <p class="eyebrow">Ein Beispiel</p>
       <h2>Das kleine Massivholztor</h2>
@@ -457,7 +457,7 @@ ${cta()}`,
       <p class="lead">Mein Name ist Philipp Furtmann. Seit dem Jahr 2000 führe ich das Familienunternehmen als Urenkel des Firmengründers in vierter Generation.</p>
       <p><strong>Philipp Furtmann</strong><br>Schreiner und Möbelkaufmann · Raum-, Möbel- und Lichtplanung</p>
     </div>
-    ${photo('philipp-furtmann', 'Porträt Philipp Furtmann', '4/5')}
+    ${photo('ueber-uns-raum', 'Wohnraum unter der Dachschräge', '4/5')}
   </div>
 </section>
 <section class="sand">
