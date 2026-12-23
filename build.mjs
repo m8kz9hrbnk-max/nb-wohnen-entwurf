@@ -6,10 +6,10 @@ const SITE = 'https://www.nb-wohnen.de';
 // ENTWURF=1: Fassung zum Herumzeigen auf statischem Hosting (nicht indexiert, Formular sendet nicht).
 const ENTWURF = process.env.ENTWURF === '1';
 const nav = [
-  ['gardinen-stoffe.html', 'Gardinen & Stoffe'],
-  ['sicht-sonnenschutz.html', 'Sicht- & Sonnenschutz'],
   ['moebel-raumplanung.html', 'Möbel & Raumplanung'],
   ['reparaturen-sonderanfertigungen.html', 'Reparaturen'],
+  ['gardinen-stoffe.html', 'Gardinen & Stoffe'],
+  ['sicht-sonnenschutz.html', 'Sicht- & Sonnenschutz'],
   ['referenzen.html', 'Referenzen'],
   ['arbeitsweise.html', 'So arbeiten wir'],
   ['ueber-uns.html', 'Über uns'],
@@ -19,7 +19,7 @@ const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'HomeGoodsStore',
   name: 'NB Wohnen GmbH',
-  description: 'Raumausstattung und Schreinerei in Wiesbaden: Stoffstudio, eigenes Nähatelier, Möbel nach Maß, Raum- und Lichtplanung.',
+  description: 'Schreinerei und Raumausstattung in Wiesbaden: Möbel nach Maß, Raum- und Lichtplanung, Stoffstudio und eigenes Nähatelier.',
   url: SITE,
   telephone: '+49 611 300269',
   email: 'info@nb-wohnen.de',
@@ -64,7 +64,7 @@ ${p.body}
     <div class="foot-grid">
       <div>
         <p class="foot-claim">Sonderlösungen sind unser Standard.</p>
-        <p>Raumausstattung und Schreinerei in Wiesbaden. Familienbetrieb in vierter Generation.</p>
+        <p>Schreinerei und Raumausstattung in Wiesbaden. Familienbetrieb in vierter Generation.</p>
       </div>
       <div>
         <h2>Besuchen Sie uns</h2>

@@ -53,13 +53,13 @@ export const pages = [
   /* ---------- Startseite ---------- */
   {
     slug: 'index.html',
-    title: 'NB – Wohnen | Raumausstattung und Schreinerei in Wiesbaden',
-    description: 'Gardinen und Vorhänge nach Maß, Möbel aus der eigenen Schreinerei, Reparaturen sowie Raum- und Lichtplanung. Familienbetrieb in vierter Generation in Wiesbaden.',
+    title: 'NB – Wohnen | Schreinerei und Raumausstattung in Wiesbaden',
+    description: 'Möbel nach Maß aus der eigenen Schreinerei, Raum- und Lichtplanung, Reparaturen sowie Gardinen und Vorhänge nach Maß. Familienbetrieb in vierter Generation in Wiesbaden.',
     body: `
 <section class="hero">
   <div class="wrap">
     <div>
-      <p class="eyebrow">NB – Wohnen · Raumausstattung und Schreinerei in Wiesbaden</p>
+      <p class="eyebrow">NB – Wohnen · Schreinerei und Raumausstattung in Wiesbaden</p>
       <h1>Sonderlösungen sind unser Standard.</h1>
       <p class="lead">Fehlt Ihnen in Ihrer Küche ein Regal, das zu den vorhandenen Möbeln passt? Oder wünschen Sie sich für Ihre Sitzbank eine bequeme Auflage nach Maß? Erzählen Sie uns, was Ihnen fehlt. Wir nehmen uns auch für kleine Projekte Zeit.</p>
       <p>In unseren Wiesbadener Werkstätten arbeiten wir mit Holz, Metall und Stoff. Wir ergänzen vorhandene Möbel, übernehmen kleinere Reparaturen und fertigen Einzelstücke nach Maß. Wenn Sie einen ganzen Raum neu gestalten möchten, begleiten wir Sie auch bei der Möbel- und Lichtplanung.</p>
@@ -76,23 +76,9 @@ export const pages = [
   <div class="wrap">
     <div class="head">
       <p class="eyebrow">Womit können wir Ihnen helfen?</p>
-      <h2>Stoffstudio, Nähatelier und Schreinerei arbeiten bei uns zusammen.</h2>
+      <h2>Schreinerei, Stoffstudio und Nähatelier arbeiten bei uns zusammen.</h2>
     </div>
     <div class="grid g4">
-      <a class="card" href="gardinen-stoffe.html">
-        ${photo('start-gardinen', 'Vorhang im Gegenlicht', '4/5')}
-        <h3>Gardinen & Stoffe</h3>
-        <p class="q">Wie viel Licht soll durch den Vorhang fallen? Welche Farbe passt zum Sofa?</p>
-        <p>In unserem Stoffstudio legen Sie Stoffe nebeneinander und vergleichen ihre Wirkung im Licht. Genäht wird im eigenen Nähatelier.</p>
-        <span class="more">Gardinen nach Maß</span>
-      </a>
-      <a class="card" href="sicht-sonnenschutz.html">
-        ${photo('start-sonnenschutz', 'Plissee oder Faltrollo am Fenster', '4/5')}
-        <h3>Sicht- & Sonnenschutz</h3>
-        <p class="q">Tagsüber Licht im Raum und trotzdem vor Einblicken geschützt?</p>
-        <p>Wir beraten Sie zu Plissees, Faltrollos und den Systemen von Wood & Washi.</p>
-        <span class="more">Lösungen fürs Fenster</span>
-      </a>
       <a class="card" href="moebel-raumplanung.html">
         ${photo('start-moebel', 'Einbauschrank oder Sideboard aus eigener Fertigung', '4/5')}
         <h3>Möbel & Raumplanung</h3>
@@ -106,6 +92,20 @@ export const pages = [
         <p class="q">Bei mir klemmt eine Tür. Kann ich mich damit an Sie wenden?</p>
         <p>Ja. Auch ein zusätzliches Küchenregal oder eine Reparatur an einem Möbelstück ist bei uns willkommen.</p>
         <span class="more">Reparaturen & Einzelstücke</span>
+      </a>
+      <a class="card" href="gardinen-stoffe.html">
+        ${photo('start-gardinen', 'Vorhang im Gegenlicht', '4/5')}
+        <h3>Gardinen & Stoffe</h3>
+        <p class="q">Wie viel Licht soll durch den Vorhang fallen? Welche Farbe passt zum Sofa?</p>
+        <p>In unserem Stoffstudio legen Sie Stoffe nebeneinander und vergleichen ihre Wirkung im Licht. Genäht wird im eigenen Nähatelier.</p>
+        <span class="more">Gardinen nach Maß</span>
+      </a>
+      <a class="card" href="sicht-sonnenschutz.html">
+        ${photo('start-sonnenschutz', 'Plissee oder Faltrollo am Fenster', '4/5')}
+        <h3>Sicht- & Sonnenschutz</h3>
+        <p class="q">Tagsüber Licht im Raum und trotzdem vor Einblicken geschützt?</p>
+        <p>Wir beraten Sie zu Plissees, Faltrollos und den Systemen von Wood & Washi.</p>
+        <span class="more">Lösungen fürs Fenster</span>
       </a>
     </div>
   </div>

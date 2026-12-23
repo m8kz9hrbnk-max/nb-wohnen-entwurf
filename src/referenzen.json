@@ -56,38 +56,6 @@
     ]
   },
   {
-    "id": "altbau-vorhaenge",
-    "titel": "Wohnzimmer im Altbau",
-    "unterzeile": "Vorhänge, Stores und Schienen",
-    "fotograf": "Patrick Bäuml, Wiesbaden",
-    "fotos": [
-      {
-        "file": "altbau-vorhaenge-1.jpg",
-        "alt": "Wohnzimmer mit gemusterten Vorhängen",
-        "w": 1200,
-        "h": 800
-      },
-      {
-        "file": "altbau-vorhaenge-2.jpg",
-        "alt": "Vorhang neben dem Sofa",
-        "w": 1000,
-        "h": 1500
-      },
-      {
-        "file": "altbau-vorhaenge-3.jpg",
-        "alt": "Vorhang und Store am Fenster",
-        "w": 1200,
-        "h": 890
-      },
-      {
-        "file": "altbau-vorhaenge-4.jpg",
-        "alt": "Vorhangschiene im Detail",
-        "w": 1200,
-        "h": 800
-      }
-    ]
-  },
-  {
     "id": "wohnkueche-insel",
     "titel": "Wohnküche mit Kochinsel",
     "unterzeile": "Küche, Essplatz und Sideboard",
@@ -116,58 +84,6 @@
         "alt": "Hängeschränke und schwebendes Sideboard",
         "w": 1104,
         "h": 1500
-      }
-    ]
-  },
-  {
-    "id": "essplatz-fenster",
-    "titel": "Essplatz am Fenster",
-    "unterzeile": "Tisch, Bank und Regalwand",
-    "fotograf": "Patrick Bäuml, Wiesbaden",
-    "fotos": [
-      {
-        "file": "essplatz-fenster-1.jpg",
-        "alt": "Tisch mit Bank vor der Fensterfront",
-        "w": 1200,
-        "h": 800
-      },
-      {
-        "file": "essplatz-fenster-2.jpg",
-        "alt": "Unterschränke unter dem Fenster mit angebautem Tisch",
-        "w": 1200,
-        "h": 800
-      },
-      {
-        "file": "essplatz-fenster-3.jpg",
-        "alt": "Regalwand als Raumteiler",
-        "w": 1000,
-        "h": 1500
-      },
-      {
-        "file": "essplatz-fenster-4.jpg",
-        "alt": "Regalfach aus Eiche",
-        "w": 1200,
-        "h": 800
-      }
-    ]
-  },
-  {
-    "id": "apartment-stores",
-    "titel": "Apartment mit Schiebetüren",
-    "unterzeile": "Stores und Raumtrennung",
-    "fotograf": "Patrick Bäuml, Wiesbaden",
-    "fotos": [
-      {
-        "file": "apartment-stores-1.jpg",
-        "alt": "Stores und Schiebetüren zwischen zwei Räumen",
-        "w": 1200,
-        "h": 800
-      },
-      {
-        "file": "apartment-stores-2.jpg",
-        "alt": "Vorhangstoff im Detail",
-        "w": 1200,
-        "h": 800
       }
     ]
   },
@@ -206,6 +122,38 @@
         "alt": "Garderobe am Eingang",
         "w": 1200,
         "h": 1480
+      }
+    ]
+  },
+  {
+    "id": "essplatz-fenster",
+    "titel": "Essplatz am Fenster",
+    "unterzeile": "Tisch, Bank und Regalwand",
+    "fotograf": "Patrick Bäuml, Wiesbaden",
+    "fotos": [
+      {
+        "file": "essplatz-fenster-1.jpg",
+        "alt": "Tisch mit Bank vor der Fensterfront",
+        "w": 1200,
+        "h": 800
+      },
+      {
+        "file": "essplatz-fenster-2.jpg",
+        "alt": "Unterschränke unter dem Fenster mit angebautem Tisch",
+        "w": 1200,
+        "h": 800
+      },
+      {
+        "file": "essplatz-fenster-3.jpg",
+        "alt": "Regalwand als Raumteiler",
+        "w": 1000,
+        "h": 1500
+      },
+      {
+        "file": "essplatz-fenster-4.jpg",
+        "alt": "Regalfach aus Eiche",
+        "w": 1200,
+        "h": 800
       }
     ]
   },
@@ -380,6 +328,58 @@
       {
         "file": "sekretaer-2.jpg",
         "alt": "Sekretär mit Stuhl",
+        "w": 1200,
+        "h": 800
+      }
+    ]
+  },
+  {
+    "id": "altbau-vorhaenge",
+    "titel": "Wohnzimmer im Altbau",
+    "unterzeile": "Vorhänge, Stores und Schienen",
+    "fotograf": "Patrick Bäuml, Wiesbaden",
+    "fotos": [
+      {
+        "file": "altbau-vorhaenge-1.jpg",
+        "alt": "Wohnzimmer mit gemusterten Vorhängen",
+        "w": 1200,
+        "h": 800
+      },
+      {
+        "file": "altbau-vorhaenge-2.jpg",
+        "alt": "Vorhang neben dem Sofa",
+        "w": 1000,
+        "h": 1500
+      },
+      {
+        "file": "altbau-vorhaenge-3.jpg",
+        "alt": "Vorhang und Store am Fenster",
+        "w": 1200,
+        "h": 890
+      },
+      {
+        "file": "altbau-vorhaenge-4.jpg",
+        "alt": "Vorhangschiene im Detail",
+        "w": 1200,
+        "h": 800
+      }
+    ]
+  },
+  {
+    "id": "apartment-stores",
+    "titel": "Apartment mit Schiebetüren",
+    "unterzeile": "Stores und Raumtrennung",
+    "fotograf": "Patrick Bäuml, Wiesbaden",
+    "fotos": [
+      {
+        "file": "apartment-stores-1.jpg",
+        "alt": "Stores und Schiebetüren zwischen zwei Räumen",
+        "w": 1200,
+        "h": 800
+      },
+      {
+        "file": "apartment-stores-2.jpg",
+        "alt": "Vorhangstoff im Detail",
         "w": 1200,
         "h": 800
       }
