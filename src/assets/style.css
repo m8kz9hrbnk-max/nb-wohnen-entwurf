@@ -160,6 +160,14 @@ form{display:grid;gap:1.1rem}
 label{font-weight:600;color:var(--ink);font-size:1rem;display:grid;gap:.35rem}
 input,textarea{font:inherit;color:var(--ink);background:#fff;border:1px solid #b9b0a1;padding:.8rem .9rem;border-radius:0;width:100%}
 textarea{min-height:9rem;resize:vertical}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.check{display:flex;gap:.7rem;align-items:flex-start;font-weight:400}
+.check input{width:1.3rem;height:1.3rem;flex:none;margin-top:.2rem}
+input[type=file]{padding:.6rem;font-weight:400}
+.form-status{margin:0;font-weight:600;min-height:1.6em}
+.form-status.ok{color:#2f5d3a}
+.form-status.error{color:#9b2c1f}
+button:disabled{opacity:.6;cursor:default}
 .hint{font-size:.98rem;color:var(--muted)}
 .dark .hint{color:var(--on-dark-muted)}
 address{font-style:normal}

@@ -5,10 +5,31 @@ toggle?.addEventListener('click', () => {
   toggle.setAttribute('aria-expanded', open);
 });
 
-// Kontaktformular ohne Server: öffnet das E-Mail-Programm mit vorausgefüllter Nachricht.
-document.getElementById('anfrage')?.addEventListener('submit', (e) => {
+// Kontaktformular: sendet an kontakt.php und zeigt die Antwort auf der Seite. Ohne JavaScript greift der normale Formularversand.
+const form = document.getElementById('anfrage');
+form?.addEventListener('submit', async (e) => {
   e.preventDefault();
-  const f = new FormData(e.target);
-  const body = `${f.get('nachricht')}\n\nName: ${f.get('name')}\nTelefon: ${f.get('telefon') || '-'}`;
-  location.href = `mailto:info@nb-wohnen.de?subject=${encodeURIComponent('Anfrage über die Website')}&body=${encodeURIComponent(body)}`;
+  const status = form.querySelector('.form-status');
+  const button = form.querySelector('button[type=submit]');
+  const files = [...form.querySelector('input[type=file]').files];
+  status.className = 'form-status';
+  if (files.length > 3 || files.some((f) => f.size > 8 * 1024 * 1024)) {
+    status.textContent = 'Bitte senden Sie höchstens 3 Fotos mit jeweils maximal 8 MB.';
+    status.classList.add('error');
+    return;
+  }
+  button.disabled = true;
+  status.textContent = 'Nachricht wird gesendet …';
+  let ok = false;
+  let message = 'Die Nachricht konnte nicht gesendet werden. Bitte rufen Sie uns an: 0611 300269.';
+  try {
+    const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+    const data = await res.json();
+    ok = data.ok;
+    message = data.message;
+  } catch {}
+  status.textContent = message;
+  status.classList.add(ok ? 'ok' : 'error');
+  button.disabled = false;
+  if (ok) form.reset();
 });

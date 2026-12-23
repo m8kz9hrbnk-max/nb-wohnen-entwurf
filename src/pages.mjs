@@ -491,14 +491,22 @@ ${cta()}`,
 ${hero('Kontakt', 'Wie können wir Ihnen helfen?', 'Sie sind sich unsicher, ob wir bei Ihrer Reparatur oder Ihrer Idee helfen können? Schreiben Sie uns ein paar Zeilen. Wenn Sie möchten, schicken Sie uns ein Foto dazu. So können wir uns ein erstes Bild machen und mit Ihnen besprechen, was möglich ist.')}
 <section style="padding-top:0">
   <div class="wrap split top">
-    <form id="anfrage">
+    <form id="anfrage" action="kontakt.php" method="post" enctype="multipart/form-data">
       <label>Ihr Anliegen
-        <textarea name="nachricht" required placeholder="Zum Beispiel: In meiner Küche fehlt ein Regal neben dem Fenster …"></textarea>
+        <textarea name="nachricht" required maxlength="5000" placeholder="Zum Beispiel: In meiner Küche fehlt ein Regal neben dem Fenster …"></textarea>
       </label>
-      <label>Name <input name="name" required autocomplete="name"></label>
-      <label>Telefon (optional) <input name="telefon" type="tel" autocomplete="tel"></label>
-      <p class="hint">Mit „Nachricht vorbereiten“ öffnet sich Ihr E-Mail-Programm mit dem Text. Dort können Sie Fotos anhängen und die Nachricht absenden.</p>
-      <div><button class="btn" type="submit">Nachricht vorbereiten</button></div>
+      <label>Name <input name="name" required maxlength="120" autocomplete="name"></label>
+      <label>E-Mail <input name="email" type="email" required autocomplete="email"></label>
+      <label>Telefon (optional) <input name="telefon" type="tel" maxlength="60" autocomplete="tel"></label>
+      <label>Fotos (optional, bis zu 3)
+        <input name="fotos[]" type="file" accept="image/jpeg,image/png,image/webp,image/heic,image/heif" multiple>
+      </label>
+      <p class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></p>
+      <label class="check"><input type="checkbox" name="einwilligung" value="1" required>
+        <span>Ich bin einverstanden, dass meine Angaben zur Beantwortung meiner Anfrage verarbeitet werden. Hinweise dazu stehen im <a href="datenschutz.html">Datenschutz</a>.</span>
+      </label>
+      <div><button class="btn" type="submit">Nachricht senden</button></div>
+      <p class="form-status" role="status" aria-live="polite"></p>
     </form>
     <div class="facts">
       <div><h3>Telefon</h3><p><a class="big-link" href="tel:+49611300269">0611 300269</a></p></div>
@@ -519,6 +527,19 @@ ${hero('Kontakt', 'Wie können wir Ihnen helfen?', 'Sie sind sich unsicher, ob w
   },
 
   /* ---------- Rechtliches ---------- */
+  {
+    slug: 'kontakt-danke.html',
+    title: 'Vielen Dank | NB – Wohnen',
+    description: 'Ihre Nachricht ist bei uns angekommen.',
+    noindex: true,
+    body: `
+<section><div class="wrap prose">
+  <p class="eyebrow">Kontakt</p>
+  <h1>Vielen Dank.</h1>
+  <p class="lead">Ihre Nachricht ist bei uns angekommen. Wir melden uns bei Ihnen.</p>
+  <a class="btn ghost" href="index.html">Zur Startseite</a>
+</div></section>`,
+  },
   {
     slug: 'impressum.html',
     title: 'Impressum | NB – Wohnen',
@@ -550,8 +571,8 @@ ${hero('Kontakt', 'Wie können wir Ihnen helfen?', 'Sie sind sich unsicher, ob w
   <p>NB Wohnen GmbH, Kaiser-Friedrich-Ring 4, 65185 Wiesbaden, <a href="mailto:info@nb-wohnen.de">info@nb-wohnen.de</a></p>
   <h2>Was diese Website technisch tut</h2>
   <p>Diese Website setzt keine Cookies, verwendet keine Analyse- oder Trackingdienste und lädt keine Schriften oder Skripte von Dritten. Schriften und Bilder werden vom eigenen Server ausgeliefert.</p>
-  <h2>Kontaktaufnahme</h2>
-  <p>Das Kontaktformular überträgt keine Daten an uns. Es öffnet Ihr E-Mail-Programm. Wenn Sie uns eine E-Mail senden oder uns anrufen, verarbeiten wir Ihre Angaben, um Ihre Anfrage zu beantworten.</p>
+  <h2>Kontaktformular</h2>
+  <p>Wenn Sie das Kontaktformular absenden, werden Ihr Name, Ihre E-Mail-Adresse, optional Ihre Telefonnummer, Ihre Nachricht und die angehängten Fotos per E-Mail an info@nb-wohnen.de übermittelt. Wir verwenden diese Angaben ausschließlich, um Ihre Anfrage zu beantworten. Auf dem Webserver werden sie nicht gespeichert.</p>
 </div></section>`,
   },
 ];

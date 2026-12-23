@@ -94,6 +94,7 @@ ${p.body}
 rmSync('dist', { recursive: true, force: true });
 mkdirSync('dist');
 cpSync('src/assets', 'dist/assets', { recursive: true });
+cpSync('src/kontakt.php', 'dist/kontakt.php');
 for (const p of pages) writeFileSync(`dist/${p.slug}`, layout(p));
 writeFileSync('dist/robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 writeFileSync(
