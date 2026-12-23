@@ -150,7 +150,11 @@ blockquote{margin:0;font:500 clamp(1.6rem,3vw,2.3rem)/1.25 var(--serif);color:va
 .dark blockquote{color:#fff}
 .brands h3{font:600 .9rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:.8rem}
 .brands ul{list-style:none;padding:0;margin:0 0 2.2rem;display:flex;flex-wrap:wrap;gap:.5rem .6rem}
-.brands li{border:1px solid var(--line);padding:.35rem .8rem;font-size:1rem;background:var(--bg);color:var(--ink)}
+.brands li{border:1px solid var(--line);font-size:1rem;background:var(--bg);color:var(--ink)}
+.brands li:not(:has(a)),.brands li a{display:block;padding:.35rem .8rem}
+.brands li a{color:inherit;text-decoration:none}
+.brands li a::after{content:' ↗';color:var(--accent);font-size:.85em}
+.brands li a:hover,.brands li a:focus-visible{background:var(--sand)}
 .cta{text-align:center}
 .cta h2,.cta p{margin-inline:auto}
 .cta .actions{justify-content:center}
