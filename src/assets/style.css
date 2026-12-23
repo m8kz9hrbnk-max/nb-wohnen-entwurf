@@ -192,3 +192,11 @@ address{font-style:normal}
 .prose h2{font-size:clamp(1.6rem,2.6vw,2rem);margin-top:2.2rem}
 .prose{max-width:46rem}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Referenzen */
+.ref-fotos{columns:3;column-gap:clamp(.8rem,1.6vw,1.4rem)}
+.ref-fotos a{display:block;break-inside:avoid;margin-bottom:clamp(.8rem,1.6vw,1.4rem)}
+.ref-fotos img{width:100%;height:auto;background:var(--sand)}
+.ref-credit{font-size:.9rem;color:var(--muted);margin-top:.4rem}
+@media (max-width:1000px){.ref-fotos{columns:2}}
+@media (max-width:560px){.ref-fotos{columns:1}}

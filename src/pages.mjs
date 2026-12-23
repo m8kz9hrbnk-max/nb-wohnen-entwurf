@@ -1,4 +1,21 @@
+import { readFileSync } from 'node:fs';
 import { photo } from './lib.mjs';
+
+// Referenzprojekte: Titel, Fotos und Bildbeschreibungen stehen in src/referenzen.json.
+const referenzen = JSON.parse(readFileSync('src/referenzen.json', 'utf8'));
+const referenzProjekt = (r, i) => `
+<section id="${r.id}"${i % 2 ? ' class="sand"' : ''}>
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">${r.unterzeile}</p>
+      <h2>${r.titel}</h2>
+    </div>
+    <div class="ref-fotos">
+      ${r.fotos.map((f) => `<a href="assets/img/ref/${f.file}"><img src="assets/img/ref/${f.file}" alt="${f.alt}" width="${f.w}" height="${f.h}" loading="lazy"></a>`).join('\n      ')}
+    </div>
+    ${r.fotograf ? `<p class="ref-credit">Fotos: ${r.fotograf}</p>` : ''}
+  </div>
+</section>`;
 
 const cta = (h = 'Was möchten Sie bei sich zu Hause verändern?') => `
 <section class="sand cta">
@@ -104,6 +121,7 @@ export const pages = [
       ${photo('projekt-raum', 'Vollständige Raumplanung: Gesamtansicht eines fertigen Raumes', '4/3', '<strong>Ein ganzer Raum.</strong> Möbel, Stoffe, Farben und Licht aufeinander abgestimmt, geplant und umgesetzt aus einer Hand.')}
       ${photo('projekt-moebel', 'Einzelnes Möbel an einer Wand', '4/3', '<strong>Ein einzelnes Möbel.</strong> Auch ein Sideboard oder ein Hängeschrank für eine bestimmte Wand ist bei uns ein eigenes Projekt.')}
     </div>
+    <div class="actions"><a class="more" href="referenzen.html">Alle Referenzen ansehen</a></div>
   </div>
 </section>
 
@@ -441,6 +459,17 @@ ${hero('So arbeiten wir', 'Einrichten aus einer Hand', 'Ob ein einzelnes Möbels
   </div>
 </section>
 ${cta()}`,
+  },
+
+  /* ---------- Referenzen ---------- */
+  {
+    slug: 'referenzen.html',
+    title: 'Referenzen: Küchen, Einbauten, Vorhänge | NB – Wohnen Wiesbaden',
+    description: 'Ausgewählte Projekte von NB Wohnen in Wiesbaden: Küchen, Einbauschränke, Arbeitsplätze, Vorhänge und Einzelmöbel aus eigener Schreinerei und eigenem Nähatelier.',
+    body: `
+${hero('Referenzen', 'Projekte, die wir umgesetzt haben', 'Vom einzelnen Möbel bis zum ganzen Haus: eine Auswahl aus unserer Arbeit, nach Projekten geordnet.')}
+${referenzen.map(referenzProjekt).join('')}
+${cta('Woran dürfen wir für Sie arbeiten?')}`,
   },
 
   /* ---------- Über uns ---------- */

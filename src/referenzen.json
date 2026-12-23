@@ -1,0 +1,388 @@
+[
+  {
+    "id": "haus-gebaelk",
+    "titel": "Haus mit altem Gebälk",
+    "unterzeile": "Küche, Essplatz, Treppe und Dachgeschoss",
+    "fotograf": "Patrick Bäuml, Wiesbaden",
+    "fotos": [
+      {
+        "file": "haus-gebaelk-1.jpg",
+        "alt": "Küche mit Kochinsel unter alten Holzbalken",
+        "w": 1200,
+        "h": 775
+      },
+      {
+        "file": "haus-gebaelk-2.jpg",
+        "alt": "Esstisch aus alten Holzbohlen mit Sitzbank",
+        "w": 1200,
+        "h": 835
+      },
+      {
+        "file": "haus-gebaelk-3.jpg",
+        "alt": "Essplatz mit Polsterbank und Plissees",
+        "w": 1200,
+        "h": 850
+      },
+      {
+        "file": "haus-gebaelk-4.jpg",
+        "alt": "Treppenstufen aus Holz",
+        "w": 1001,
+        "h": 1500
+      },
+      {
+        "file": "haus-gebaelk-5.jpg",
+        "alt": "Sofa unter der Dachschräge",
+        "w": 1200,
+        "h": 748
+      },
+      {
+        "file": "haus-gebaelk-6.jpg",
+        "alt": "Schreibtisch im Dachgeschoss",
+        "w": 1200,
+        "h": 1200
+      },
+      {
+        "file": "haus-gebaelk-7.jpg",
+        "alt": "Einbauschränke im Dachgeschoss",
+        "w": 1200,
+        "h": 826
+      },
+      {
+        "file": "haus-gebaelk-8.jpg",
+        "alt": "Schubladen im Schrankinneren",
+        "w": 1200,
+        "h": 830
+      }
+    ]
+  },
+  {
+    "id": "altbau-vorhaenge",
+    "titel": "Wohnzimmer im Altbau",
+    "unterzeile": "Vorhänge, Stores und Schienen",
+    "fotograf": "Patrick Bäuml, Wiesbaden",
+    "fotos": [
+      {
+        "file": "altbau-vorhaenge-1.jpg",
+        "alt": "Wohnzimmer mit gemusterten Vorhängen",
+        "w": 1200,
+        "h": 800
+      },
+      {
+        "file": "altbau-vorhaenge-2.jpg",
+        "alt": "Vorhang neben dem Sofa",
+        "w": 1000,
+        "h": 1500
+      },
+      {
+        "file": "altbau-vorhaenge-3.jpg",
+        "alt": "Vorhang und Store am Fenster",
+        "w": 1200,
+        "h": 890
+      },
+      {
+        "file": "altbau-vorhaenge-4.jpg",
+        "alt": "Vorhangschiene im Detail",
+        "w": 1200,
+        "h": 800
+      }
+    ]
+  },
+  {
+    "id": "wohnkueche-insel",
+    "titel": "Wohnküche mit Kochinsel",
+    "unterzeile": "Küche, Essplatz und Sideboard",
+    "fotograf": null,
+    "fotos": [
+      {
+        "file": "wohnkueche-insel-1.jpg",
+        "alt": "Kochinsel mit Lichtband",
+        "w": 1200,
+        "h": 800
+      },
+      {
+        "file": "wohnkueche-insel-2.jpg",
+        "alt": "Essplatz vor der Küche",
+        "w": 1200,
+        "h": 834
+      },
+      {
+        "file": "wohnkueche-insel-3.jpg",
+        "alt": "Küchenrückwand mit Blütenmotiv",
+        "w": 1200,
+        "h": 843
+      },
+      {
+        "file": "wohnkueche-insel-4.jpg",
+        "alt": "Hängeschränke und schwebendes Sideboard",
+        "w": 1104,
+        "h": 1500
+      }
+    ]
+  },
+  {
+    "id": "essplatz-fenster",
+    "titel": "Essplatz am Fenster",
+    "unterzeile": "Tisch, Bank und Regalwand",
+    "fotograf": "Patrick Bäuml, Wiesbaden",
+    "fotos": [
+      {
+        "file": "essplatz-fenster-1.jpg",
+        "alt": "Tisch mit Bank vor der Fensterfront",
+        "w": 1200,
+        "h": 800
+      },
+      {
+        "file": "essplatz-fenster-2.jpg",
+        "alt": "Unterschränke unter dem Fenster mit angebautem Tisch",
+        "w": 1200,
+        "h": 800
+      },
+      {
+        "file": "essplatz-fenster-3.jpg",
+        "alt": "Regalwand als Raumteiler",
+        "w": 1000,
+        "h": 1500
+      },
+      {
+        "file": "essplatz-fenster-4.jpg",
+        "alt": "Regalfach aus Eiche",
+        "w": 1200,
+        "h": 800
+      }
+    ]
+  },
+  {
+    "id": "apartment-stores",
+    "titel": "Apartment mit Schiebetüren",
+    "unterzeile": "Stores und Raumtrennung",
+    "fotograf": "Patrick Bäuml, Wiesbaden",
+    "fotos": [
+      {
+        "file": "apartment-stores-1.jpg",
+        "alt": "Stores und Schiebetüren zwischen zwei Räumen",
+        "w": 1200,
+        "h": 800
+      },
+      {
+        "file": "apartment-stores-2.jpg",
+        "alt": "Vorhangstoff im Detail",
+        "w": 1200,
+        "h": 800
+      }
+    ]
+  },
+  {
+    "id": "flur-ankleide-bad",
+    "titel": "Flur, Ankleide und Bad",
+    "unterzeile": "Einbauten vom Eingang bis ins Bad",
+    "fotograf": null,
+    "fotos": [
+      {
+        "file": "flur-ankleide-bad-1.jpg",
+        "alt": "Einbaugarderobe mit Sitznische",
+        "w": 1182,
+        "h": 1500
+      },
+      {
+        "file": "flur-ankleide-bad-2.jpg",
+        "alt": "Ankleide mit Schiebetüren",
+        "w": 1200,
+        "h": 800
+      },
+      {
+        "file": "flur-ankleide-bad-3.jpg",
+        "alt": "Bad mit Waschtisch und Einbauschrank",
+        "w": 1200,
+        "h": 763
+      },
+      {
+        "file": "flur-ankleide-bad-4.jpg",
+        "alt": "Blick in die Ankleide",
+        "w": 1009,
+        "h": 1500
+      },
+      {
+        "file": "flur-ankleide-bad-5.jpg",
+        "alt": "Garderobe am Eingang",
+        "w": 1200,
+        "h": 1480
+      }
+    ]
+  },
+  {
+    "id": "helle-kueche",
+    "titel": "Helle Küche",
+    "unterzeile": "Küche mit Insel und Schrankwand",
+    "fotograf": null,
+    "fotos": [
+      {
+        "file": "helle-kueche-1.jpg",
+        "alt": "Küche mit Kochinsel",
+        "w": 1200,
+        "h": 782
+      },
+      {
+        "file": "helle-kueche-2.jpg",
+        "alt": "Arbeitsfläche der Kochinsel",
+        "w": 1200,
+        "h": 709
+      },
+      {
+        "file": "helle-kueche-3.jpg",
+        "alt": "Schrank mit beleuchteten Fächern",
+        "w": 1000,
+        "h": 1500
+      }
+    ]
+  },
+  {
+    "id": "wohnen-arbeiten",
+    "titel": "Wohnen, Essen und Arbeiten",
+    "unterzeile": "Bücherwand, Arbeitsplatz und Ankleide",
+    "fotograf": null,
+    "fotos": [
+      {
+        "file": "wohnen-arbeiten-1.jpg",
+        "alt": "Essplatz vor der Bücherwand",
+        "w": 1200,
+        "h": 800
+      },
+      {
+        "file": "wohnen-arbeiten-2.jpg",
+        "alt": "Eingebauter Arbeitsplatz",
+        "w": 1200,
+        "h": 887
+      },
+      {
+        "file": "wohnen-arbeiten-3.jpg",
+        "alt": "Ankleide mit offenen Regalen",
+        "w": 1000,
+        "h": 1500
+      }
+    ]
+  },
+  {
+    "id": "wohnhaus-weiss",
+    "titel": "Wohnhaus in Weiß",
+    "unterzeile": "Wohnzimmer, Arbeitsplatz und Schrankwand",
+    "fotograf": null,
+    "fotos": [
+      {
+        "file": "wohnhaus-weiss-1.jpg",
+        "alt": "Wohnzimmer mit Hängesideboard",
+        "w": 1200,
+        "h": 798
+      },
+      {
+        "file": "wohnhaus-weiss-2.jpg",
+        "alt": "Hängesideboard unter dem Fernseher",
+        "w": 1200,
+        "h": 814
+      },
+      {
+        "file": "wohnhaus-weiss-3.jpg",
+        "alt": "Schreibtisch mit Bücherregal",
+        "w": 1200,
+        "h": 798
+      },
+      {
+        "file": "wohnhaus-weiss-4.jpg",
+        "alt": "Regal und Schreibtisch im Detail",
+        "w": 1200,
+        "h": 798
+      },
+      {
+        "file": "wohnhaus-weiss-5.jpg",
+        "alt": "Schrankwand im Flur",
+        "w": 1200,
+        "h": 785
+      }
+    ]
+  },
+  {
+    "id": "kueche-altbau",
+    "titel": "Küche im Altbau",
+    "unterzeile": "Dunkle Küche mit Esstisch",
+    "fotograf": null,
+    "fotos": [
+      {
+        "file": "kueche-altbau-1.jpg",
+        "alt": "Küche mit Esstisch im Altbau",
+        "w": 1200,
+        "h": 800
+      },
+      {
+        "file": "kueche-altbau-2.jpg",
+        "alt": "Küchenzeile mit Arbeitsplatte",
+        "w": 1200,
+        "h": 768
+      },
+      {
+        "file": "kueche-altbau-3.jpg",
+        "alt": "Spüle im Detail",
+        "w": 1200,
+        "h": 1198
+      }
+    ]
+  },
+  {
+    "id": "kueche-dunkle-platte",
+    "titel": "Küche mit dunkler Arbeitsplatte",
+    "unterzeile": "Küche mit Halbinsel",
+    "fotograf": null,
+    "fotos": [
+      {
+        "file": "kueche-dunkle-platte-1.jpg",
+        "alt": "Küche mit Halbinsel",
+        "w": 1200,
+        "h": 800
+      },
+      {
+        "file": "kueche-dunkle-platte-2.jpg",
+        "alt": "Hochschränke mit Backofen",
+        "w": 1200,
+        "h": 800
+      }
+    ]
+  },
+  {
+    "id": "vorratsschrank",
+    "titel": "Vorratsschrank mit Schiebetür",
+    "unterzeile": "Ein Schrank neben der Küche",
+    "fotograf": "Patrick Bäuml, Wiesbaden",
+    "fotos": [
+      {
+        "file": "vorratsschrank-1.jpg",
+        "alt": "Schrank mit geschlossener Schiebetür",
+        "w": 1061,
+        "h": 1500
+      },
+      {
+        "file": "vorratsschrank-2.jpg",
+        "alt": "Schrank mit geöffneter Schiebetür",
+        "w": 1053,
+        "h": 1500
+      }
+    ]
+  },
+  {
+    "id": "sekretaer",
+    "titel": "Sekretär",
+    "unterzeile": "Ein Einzelmöbel aus der Werkstatt",
+    "fotograf": null,
+    "fotos": [
+      {
+        "file": "sekretaer-1.jpg",
+        "alt": "Sekretär mit geöffneten Türen und ausgezogener Schreibplatte",
+        "w": 1200,
+        "h": 800
+      },
+      {
+        "file": "sekretaer-2.jpg",
+        "alt": "Sekretär mit Stuhl",
+        "w": 1200,
+        "h": 800
+      }
+    ]
+  }
+]

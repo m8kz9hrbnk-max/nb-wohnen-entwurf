@@ -9,7 +9,8 @@ const nav = [
   ['gardinen-stoffe.html', 'Gardinen & Stoffe'],
   ['sicht-sonnenschutz.html', 'Sicht- & Sonnenschutz'],
   ['moebel-raumplanung.html', 'Möbel & Raumplanung'],
-  ['reparaturen-sonderanfertigungen.html', 'Reparaturen & Sonderanfertigungen'],
+  ['reparaturen-sonderanfertigungen.html', 'Reparaturen'],
+  ['referenzen.html', 'Referenzen'],
   ['arbeitsweise.html', 'So arbeiten wir'],
   ['ueber-uns.html', 'Über uns'],
 ];
