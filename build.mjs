@@ -26,7 +26,7 @@ const jsonLd = {
 };
 
 const layout = (p) => `<!doctype html>
-<html lang="de">
+<html lang="de"${ENTWURF ? ' data-entwurf="1"' : ''}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
