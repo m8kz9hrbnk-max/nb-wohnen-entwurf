@@ -47,7 +47,45 @@ const brands = {
   'Licht und Leuchten': ['Buschfeld', 'Mawa'],
   'Tapeten und Wandbeläge': ['Wall & Decò'],
 };
-const brandList = (keys) => `<div class="brands">${keys.map((k) => `<h3>${k}</h3><ul>${brands[k].map((b) => `<li>${b}</li>`).join('')}</ul>`).join('')}</div>`;
+// Offizielle Seiten der Hersteller. Für ein Partnerprogramm hier die Adresse mit Partner-ID eintragen und den Namen in `affiliate` aufnehmen.
+const brandUrls = {
+  'Zimmer + Rohde': 'https://www.zimmer-rohde.com/de/',
+  'Etamine': 'https://www.zimmer-rohde.com/de/brands/etamine/',
+  'Ardecora': 'https://www.zimmer-rohde.com/de/brands/ardecora/',
+  'ADO': 'https://www.ado-goldkante.de/',
+  'ROMO': 'https://www.romo.com/',
+  'Villa Nova': 'https://www.villanova.co.uk/',
+  'Black Edition': 'https://www.blackedition.com/',
+  'Zinc Textile': 'https://www.zinctextile.com/',
+  'JAB ANSTOETZ': 'https://www.jab.de/',
+  'JAB ANSTOETZ Flooring': 'https://www.jab.de/',
+  'Chivasso': 'https://chivasso.jab.de/',
+  'Carlucci': 'https://carlucci.jab.de/',
+  'Nya Nordiska': 'https://nya.com/',
+  'Castello del Barro': 'https://www.castellodelbarro.com/',
+  'Tisca': 'https://www.tisca.com/',
+  'Tisca Schweiz': 'https://www.tisca.com/',
+  'Silent Gliss': 'https://www.silentgliss.de/',
+  'Interstil': 'https://interstil.de/',
+  'intra-in': 'https://intra-in.de/',
+  'artline': 'https://www.artline.de/de/',
+  'Wood & Washi': 'https://woodandwashi.com/',
+  'BW – Bielefelder Werkstätten': 'https://bielefelder-werkstaetten.jab.de/',
+  'Eggersmann': 'https://www.eggersmann.com/de/',
+  'Würmseher': 'https://www.wuermseher.com/',
+  'Cardiac': 'https://www.cardiac.de/',
+  'KFF': 'https://www.kff.de/',
+  'Frost': 'https://frostdenmark.com/',
+  'Quooker': 'https://www.quooker.de/',
+  'Van Besouw': 'https://www.besouw.nl/',
+  'Buschfeld': 'https://www.buschfeld.de/',
+  'Wall & Decò': 'https://www.wallanddeco.com/',
+};
+const affiliate = new Set([]);
+const brandItem = (b) => brandUrls[b]
+  ? `<li><a href="${brandUrls[b]}" target="_blank" rel="${affiliate.has(b) ? 'sponsored ' : ''}noopener">${b}</a></li>`
+  : `<li>${b}</li>`;
+const brandList = (keys) => `<div class="brands">${keys.map((k) => `<h3>${k}</h3><ul>${brands[k].map(brandItem).join('')}</ul>`).join('')}</div>`;
 
 export const pages = [
   /* ---------- Startseite ---------- */
