@@ -18,6 +18,10 @@ form?.addEventListener('submit', async (e) => {
     status.classList.add('error');
     return;
   }
+  if (document.documentElement.dataset.entwurf) {
+    status.textContent = 'Dies ist ein Entwurf: Das Formular sendet hier noch nicht. Auf der fertigen Seite geht die Nachricht an info@nb-wohnen.de.';
+    return;
+  }
   button.disabled = true;
   status.textContent = 'Nachricht wird gesendet …';
   let ok = false;

@@ -3,6 +3,8 @@ import { mkdirSync, rmSync, writeFileSync, cpSync } from 'node:fs';
 import { pages } from './src/pages.mjs';
 
 const SITE = 'https://www.nb-wohnen.de';
+// ENTWURF=1: Fassung zum Herumzeigen auf statischem Hosting (nicht indexiert, Formular sendet nicht).
+const ENTWURF = process.env.ENTWURF === '1';
 const nav = [
   ['gardinen-stoffe.html', 'Gardinen & Stoffe'],
   ['sicht-sonnenschutz.html', 'Sicht- & Sonnenschutz'],
@@ -35,7 +37,7 @@ const layout = (p) => `<!doctype html>
 <meta property="og:description" content="${p.description}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
-${p.noindex ? '<meta name="robots" content="noindex">' : ''}
+${p.noindex || ENTWURF ? '<meta name="robots" content="noindex, nofollow">' : ''}
 <link rel="preload" href="assets/fonts/cormorant-garamond-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
 <link rel="icon" href="assets/img/logo-nb-wohnen.png">
@@ -94,9 +96,9 @@ ${p.body}
 rmSync('dist', { recursive: true, force: true });
 mkdirSync('dist');
 cpSync('src/assets', 'dist/assets', { recursive: true });
-cpSync('src/kontakt.php', 'dist/kontakt.php');
+if (!ENTWURF) cpSync('src/kontakt.php', 'dist/kontakt.php');
 for (const p of pages) writeFileSync(`dist/${p.slug}`, layout(p));
-writeFileSync('dist/robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
+writeFileSync('dist/robots.txt', ENTWURF ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 writeFileSync(
   'dist/sitemap.xml',
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages
